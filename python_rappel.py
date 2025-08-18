@@ -1,6 +1,8 @@
+# Les types de données
 print(type(3.5))
  # Output: <class 'float'>
 
+# Les listes
 ma_liste = [1, 2, 3, 4, 5, 6, 7, 8, 'hello', 10.5]
 ma_liste.append(2)
 ma_liste.insert(5, "nouvelle")
@@ -11,11 +13,13 @@ ma_liste[3] = []
 del ma_liste[3]
 print(ma_liste)
 
+# Les tuples
 mon_tuple = (1, 2, 3, 4, 5)
 print(mon_tuple[0])
 print(type(mon_tuple))
 print(mon_tuple)
 
+# Les dictionnaires
 mon_dictionnaire = {
     "Marie": 15, 
     "Thomas": 12, 
